@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Funngro">
+  <rect width="64" height="64" rx="16" fill="#07130b"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#1e3327" stroke-width="2"/>
+  <path d="M21 46V20h23v6.5H28.5v5.5H41v6.2H28.5V46H21Z" fill="#e7f2ea"/>
+  <circle cx="44" cy="43" r="5" fill="#5edca0"/>
+  <path d="M40.5 16.5c3.5-2.8 8.5-2.6 10.5-1.2-1.2 4.2-4.6 7-9 7.2-1.8.1-2.7-1.6-2.2-3.4.2-.9.4-1.9.7-2.6Z" fill="#07ab5d"/>
+</svg>
